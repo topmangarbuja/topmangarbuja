@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Topman 👋
+
+Full-stack Software Engineer with a strong engineering foundation  
+.NET • Angular • PostgreSQL • TDD
+
 
 <!--
 **topmangarbuja/topmangarbuja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
