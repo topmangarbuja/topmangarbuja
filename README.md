@@ -1,8 +1,36 @@
 ## Hi, I'm Topman 👋
 
-Full-stack Software Engineer with a strong engineering foundation  
-.NET • Angular • PostgreSQL • TDD
+Full-stack Software Engineer with 5+ years of experience building production-grade systems from MVP to scale.
 
+**Primary Stack:**  
+.NET • Angular (TypeScript) • PostgreSQL • TDD
+
+---
+
+### 🧠 Engineering Approach
+- Test-Driven Development (outside-in)
+- Vertical Slice (feature-based) architecture
+- SOLID principles & separation of concerns
+- CI/CD with containerised deployments
+- Focus on scalable, maintainable product systems
+
+---
+
+### 🛠 Tech & Tools
+**Backend:** .NET, C#, xUnit  
+**Frontend:** Angular, TypeScript, Jest, Testing Library  
+**E2E Testing:** Playwright  
+**DevOps:** Docker, Kubernetes, Azure DevOps  
+**Database:** PostgreSQL, SQL Server  
+**Environment:** Linux & Windows
+
+---
+
+### 🚀 What I Value
+- Clean, testable code
+- Strong engineering culture (pair programming, code reviews)
+- Continuous improvement and pragmatic design
+- Building features that deliver real business impact
 
 <!--
 **topmangarbuja/topmangarbuja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
