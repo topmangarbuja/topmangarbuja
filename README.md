@@ -29,6 +29,7 @@ Full-stack Software Engineer with 5+ years of experience building production-gra
 ### 🚀 What I Value
 - Clean, testable code
 - Strong engineering culture (pair programming, code reviews)
+- Simplicity over over-engineering
 - Continuous improvement and pragmatic design
 - Building features that deliver real business impact
 
