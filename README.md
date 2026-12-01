@@ -1,9 +1,9 @@
 ## Hi, I'm Topman 👋
 
-Full-stack Software Engineer with 5+ years of experience building production-grade systems from MVP to scale.
+Senior Software Engineer with 6+ years of experience building C#/.NET and PostgreSQL systems for production.
 
 **Primary Stack:**  
-.NET • Angular (TypeScript) • PostgreSQL • TDD
+C# • .NET • Angular • PostgreSQL • Kubernetes
 
 ---
 
@@ -18,10 +18,12 @@ Full-stack Software Engineer with 5+ years of experience building production-gra
 
 ### 🛠 Tech & Tools
 **Backend:** .NET, C#, xUnit  
-**Frontend:** Angular, TypeScript, Jest, Testing Library  
-**E2E Testing:** Playwright  
+**Frontend:** Angular, TypeScript, Tailwind CSS, Jest, Testing Library  
+**E2E Testing:** Playwright, Testcontainers  
 **DevOps:** Docker, Kubernetes, Azure DevOps  
 **Database:** PostgreSQL, SQL Server  
+**Monitoring:** Serilog, Splunk  
+**AI-Assisted Development:** GitHub Copilot  
 **Environment:** Linux & Windows
 
 ---
